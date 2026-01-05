@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio_Tech</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <header class="section-navbar">
+        <section class="top-txt">
+            <marquee class="head-txt" behavior="scroll" direction="left" scrollamount="9">
+                <p>🚚 Free & Fast Shipping <span class="dot">..</span>| 🔄 Hassle-Free 30-Day Returns <span class="dot">..</span>| 🤝 Real 24/7 Customer Support <span class="dot">..</span>| ⭐ Rated Excellent by Thousands <span class="dot">..</span>| 💚 We Plant a Tree with Every Order</p>
+            </marquee>
+        </section>
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="#" class="logo">Audio<span>Tech</span></a>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Deals</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+
+                <div class="nav-icon">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="for-video">
+        <div class="video-container">
+            <video autoplay muted loop playsinline id="video">
+                <source src="Jewelry.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-overlay">
+            <h1>Elegance Redefined</h1>
+            <p>Discover exquisite handcrafted jewelry that celebrates life's special moments. Each piece tells a story of craftsmanship and elegance.</p>
+
+            <a href="" class="btn">Shop Now</a>
+        </div>
+    </div>
+
+    <!-- little design before product Category -->
+    <div class="section-title">
+        <div class="line"></div>
+        <h2 class="title-text">
+            TRENDING COLLECTIONS
+        </h2>
+        <div class="line"></div>
+    </div>
+
+    <div class="categories-section">
+        <div class="categories-flex">
+            <!--  Necklace Category -->
+            <div class="category-card">
+                <div class="category-img-container">
+                    <img src="Necklace-2.avif" alt="Necklaces Collection" class="category-img">
+                    <div class="category-overlay"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+
+                    <div class="category-content">
+                        <h3 class="category-title">Necklaces</h3>
+                        <p class="category-description">From delicate chains to statement pieces, discover necklaces that complete your look.</p>
+                        <a href="#" class="category-btn">
+                            Explore Collection
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Bangles Category -->
+            <div class="category-card">
+                <div class="category-img-container">
+                    <img src="br3.avif" alt="Bracelet Collection" class="category-img">
+                    <div class="category-overlay"></div>
+                    <div class="category-icon">
+                        <i class="fa-regular fa-circle"></i>
+                    </div>
+                </div>
+
+                <div class="category-content">
+                    <h3 class="category-title">Bracelet</h3>
+                    <p class="category-description">Traditional and contemporary Bracelets that add elegance to every wrist.</p>
+                    <a href="#" class="category-btn">
+                        Explore Collection
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Rings Category -->
+            <div class="category-card">
+                <div class="category-img-container">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Rings Collection" class="category-img">
+                    <div class="category-overlay"></div>
+                    <div class="category-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                </div>
+
+                <div class="category-content">
+                    <h3 class="category-title">Rings</h3>
+                    <p class="category-description">Symbolic and stunning rings for every finger and occasion.</p>
+                    <a href="#" class="category-btn">
+                        Explore Collection
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        
+        </div>
+    </div>
+
+    <!-- little design before product -->
+    <div class="section-title">
+        <div class="line"></div>
+        <h2 class="title-text">
+            Products
+        </h2>
+        <div class="line"></div>
+    </div>
+
+    <!-- product section -->
+    <div class="simple-product-container" id="products-container">
+        <!-- Products will be added here by JavaScript -->
+    </div>
+
+    <div id="product-details">
+        <!-- Details will be shown here when View Details is clicked -->
+    </div>
+
+    <!-- Cart Page -->
+    <div id="cart-page" style="display: none;">
+        <div class="section-title">
+            <div class="line"></div>
+            <h2 class="title-text">
+                Your Shopping Cart
+            </h2>
+            <div class="line"></div>
+        </div>
+
+        <div id="cart-items-container" style="max-width: 1000px; margin: 0 auto; padding: 20px;">
+            <!-- Cart items will be displayed here -->
+            <p id="empty-cart-message" style="text-align: center; padding: 40px; color: #666;">
+                Your cart is empty. Add some products!
+            </p>
+            <div id="cart-items-list"></div>
+        
+            <div id="cart-total" style="margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                <div style="display: flex; justify-content: space-between; font-size: 1.2rem; font-weight: bold;">
+                    <span>Total:</span>
+                    <span id="total-price">$0.00</span>
+                </div>
+                <button id="checkout-btn" style="width: 100%; padding: 15px; background: #2ecc71; color: white; border: none; border-radius: 5px; margin-top: 20px; font-size: 1.1rem; cursor: pointer;">
+                    Proceed to Checkout
+                </button>
+                <button onclick="goBackToProducts()" style="width: 100%; padding: 15px; background: #7f8c8d; color: white; border: none; border-radius: 5px; margin-top: 10px; font-size: 1.1rem; cursor: pointer;">
+                    Continue Shopping
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Get in Touch</h3>
+                <label for="email" class="email-lable">Email:</label>
+                <a href="Mailto:abcd@gmail.com" class="email">abcd@gmail.com</a><br>
+
+                <label for="number" class="phone">Phone:</label>
+                <a href="tel:030123456789" class="phone-number">+92 31023456789</a>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+             <div class="footer-column">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bracelet</a></li>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Earrings</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                    <li><a href="#">Returns Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe for updates and exclusive offers.</p>
+                <input type="email" placeholder="Your email" style="padding: 10px; width: 100%; margin-top: 10px; border-radius: 5px; border: none;" title="Inter Email">
+                <button class="subscribe">Subscribe</button>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 AudioTech. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
